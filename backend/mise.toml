@@ -1,5 +1,5 @@
 [tools]
-python = "3.15.0"
+python = "3.15.3"
 
 [env]
 GITHUB_WATCHER_SETTINGS_YAML = "{{config_root}}/.settings/dev.yaml"
@@ -176,7 +176,7 @@ run = [
     service_name='Github Watcher Backend' \
     service_slug='github-watcher' \
     service_short_slug='backend' \
-    python_version='3.15.0' \
+    python_version='3.15.3' \
     with_trivy='true' \
     with_docker='false' \
     with_aiohttp_utils='false' \
